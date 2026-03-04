@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 /// <summary>
-/// ¿ØÖÆÄ£ÄâÆ÷
+/// ï¿½ï¿½ï¿½ï¿½Ä£ï¿½ï¿½ï¿½ï¿½
 /// </summary>
 public class KongZhiMoNi : MonoBehaviour
 {
@@ -27,7 +27,7 @@ public class KongZhiMoNi : MonoBehaviour
 
            // m_fLastDist = fNewDistance;
 
-            pottery.liLiang = Mathf.Abs(fChange*3);
+            pottery.liLiang = Mathf.Abs(fChange*10);
 
 
             Vector3 pos2 = DetectionManager.Get().GetHand(EHand.eRightHand).GetFinger(EFinger.eIndex).GetTipPosition();

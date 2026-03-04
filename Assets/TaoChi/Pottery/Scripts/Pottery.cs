@@ -20,7 +20,7 @@ public class Pottery : MonoBehaviour
     public float MaxAngle = 90;
 
     public int InfluenceLayer = 8;
-    public float TouchPower = 0.5f;
+    public float TouchPower = 1.0f;
 
     public Material theMaterial
     {
@@ -413,7 +413,7 @@ public class Pottery : MonoBehaviour
         return Mathf.Clamp(angle, min, max);
     }
     /// <summary>
-    /// Ëõ·Å
+    /// ï¿½ï¿½ï¿½ï¿½
     /// </summary>
     private void ShapingOper()
     {
@@ -508,7 +508,7 @@ public class Pottery : MonoBehaviour
 
                 if( dis < TouchRange )
                 {
-                    SetLayerRadius( vertices, i, liLiang*dirRate * Mathf.Cos( dis * TouchRate ) * TouchPower * Time.deltaTime );
+                    SetLayerRadius( vertices, i, liLiang*dirRate * Mathf.Cos( dis * TouchRate ) * TouchPower * Time.deltaTime * 3f );
                 }
             }
 
